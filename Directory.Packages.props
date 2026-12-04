@@ -19,7 +19,7 @@ SPDX-License-Identifier: MIT
         <PackageVersion Include="Microsoft.SourceLink.GitHub" Version="11.0.100" />
         <PackageVersion Include="Quartz" Version="3.17.1" />
         <PackageVersion Include="Serilog" Version="4.4.2" />
-        <PackageVersion Include="Serilog.Sinks.Console" Version="6.1.1" />
+        <PackageVersion Include="Serilog.Sinks.Console" Version="6.1.2" />
         <PackageVersion Include="Serilog.Sinks.File" Version="7.0.0" />
         <PackageVersion Include="System.ServiceProcess.ServiceController" Version="11.0.0" />
         <PackageVersion Include="TruePath" Version="2.0.0" />
